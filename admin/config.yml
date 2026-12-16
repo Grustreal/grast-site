@@ -1,0 +1,97 @@
+backend:
+  name: git-gateway
+  branch: main
+
+local_backend: false
+
+media_folder: "uploads"
+public_folder: "/uploads"
+
+publish_mode: editorial_workflow
+
+collections:
+  - name: "site"
+    label: "Настройки сайта"
+    files:
+      - name: "main"
+        label: "Весь текст и оформление"
+        file: "content/site.json"
+        format: "json"
+        fields:
+          - { label: "Название канала", name: "brand", widget: "string" }
+          - { label: "Пункт меню: Видео", name: "navVideos", widget: "string" }
+          - { label: "Пункт меню: Кто я", name: "navAbout", widget: "string" }
+          - { label: "Пункт меню: Мой подход", name: "navQuote", widget: "string" }
+          - { label: "Пункт меню: Музыка", name: "navMusic", widget: "string" }
+          - { label: "Текст главной кнопки", name: "heroPrimaryButton", widget: "string" }
+          - { label: "Текст второй кнопки", name: "heroSecondaryButton", widget: "string" }
+          - { label: "Бегущая строка — фраза 1", name: "tickerOne", widget: "string" }
+          - { label: "Бегущая строка — фраза 2", name: "tickerTwo", widget: "string" }
+          - { label: "Бегущая строка — фраза 3", name: "tickerThree", widget: "string" }
+          - { label: "Бегущая строка — фраза 4", name: "tickerFour", widget: "string" }
+          - { label: "Подзаголовок блока видео", name: "videosKicker", widget: "string" }
+          - { label: "Фильтр: Все видео", name: "filterAll", widget: "string" }
+          - { label: "Фильтр: Minecraft", name: "filterMinecraft", widget: "string" }
+          - { label: "Фильтр: Музыка", name: "filterMusic", widget: "string" }
+          - { label: "Фильтр: Другое", name: "filterOther", widget: "string" }
+          - { label: "Текст кнопки всех видео", name: "allVideosButton", widget: "string" }
+          - { label: "Подзаголовок блока «Обо мне»", name: "aboutKicker", widget: "string" }
+          - { label: "Подзаголовок цитаты", name: "quoteKicker", widget: "string" }
+          - { label: "Подзаголовок блока музыки", name: "musicKicker", widget: "string" }
+          - { label: "Надпись над главным заголовком", name: "heroEyebrow", widget: "string" }
+          - { label: "Главный заголовок — строка 1", name: "heroTitleLine1", widget: "string" }
+          - { label: "Главный заголовок — строка 2", name: "heroTitleLine2", widget: "string" }
+          - { label: "Главный заголовок — акцент", name: "heroTitleAccent", widget: "string" }
+          - { label: "Описание на первом экране", name: "heroDescription", widget: "text" }
+          - { label: "Подпись под кнопками", name: "heroFoot", widget: "string" }
+          - { label: "Надпись на иллюстрации", name: "heroSceneLabel", widget: "string" }
+          - { label: "Заголовок на иллюстрации", name: "heroSceneTitle", widget: "string" }
+          - { label: "Подпись на иллюстрации", name: "heroSceneSubtitle", widget: "string" }
+          - { label: "Фоновая картинка первого экрана (необязательно)", name: "heroImage", widget: "image", required: false }
+          - { label: "Заголовок блока видео (перенос строки через \\n)", name: "videosTitle", widget: "string" }
+          - { label: "Описание блока видео", name: "videosDescription", widget: "text" }
+          - { label: "Ссылка на YouTube-канал", name: "youtubeUrl", widget: "string", hint: "Например: https://www.youtube.com/@имя_канала" }
+          - { label: "ID YouTube-канала для автозагрузки видео", name: "youtubeChannelId", widget: "string", required: false, hint: "Вставь ID канала формата UC... — это не @ник и не ссылка на ролик." }
+          - { label: "Заголовок блока «Обо мне» (перенос строки через \\n)", name: "aboutTitle", widget: "string" }
+          - { label: "Обо мне — абзац 1", name: "aboutText", widget: "text" }
+          - { label: "Обо мне — абзац 2", name: "aboutText2", widget: "text" }
+          - { label: "Картинка блока «Обо мне» (необязательно)", name: "aboutImage", widget: "image", required: false }
+          - { label: "Статистика 1 — число", name: "statOneValue", widget: "string" }
+          - { label: "Статистика 1 — подпись", name: "statOneLabel", widget: "string" }
+          - { label: "Статистика 2 — число", name: "statTwoValue", widget: "string" }
+          - { label: "Статистика 2 — подпись", name: "statTwoLabel", widget: "string" }
+          - { label: "Статистика 3 — число", name: "statThreeValue", widget: "string" }
+          - { label: "Статистика 3 — подпись", name: "statThreeLabel", widget: "string" }
+          - { label: "Цитата", name: "quoteText", widget: "text" }
+          - { label: "Подпись цитаты", name: "quoteBy", widget: "string" }
+          - { label: "Заголовок блока музыки", name: "musicTitle", widget: "string" }
+          - { label: "Текст блока музыки", name: "musicText", widget: "text" }
+          - { label: "Текст внизу сайта", name: "footerNote", widget: "string" }
+          - { label: "Основной цвет (HEX)", name: "accent", widget: "color", enableAlpha: false }
+          - label: "Социальные сети"
+            name: "socials"
+            widget: "object"
+            fields:
+              - { label: "YouTube", name: "youtube", widget: "string", required: false }
+              - { label: "Telegram", name: "telegram", widget: "string", required: false }
+              - { label: "TikTok", name: "tiktok", widget: "string", required: false }
+
+  - name: "videos"
+    label: "Ручное управление видео"
+    files:
+      - name: "manual_videos"
+        label: "Добавить или изменить ролики вручную"
+        file: "content/videos.json"
+        format: "json"
+        fields:
+          - label: "Ролики"
+            name: "manualVideos"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Название", name: "title", widget: "string" }
+              - { label: "Описание", name: "description", widget: "text", required: false }
+              - { label: "Ссылка на YouTube или ID видео", name: "youtubeUrl", widget: "string" }
+              - { label: "Обложка (необязательно)", name: "thumbnail", widget: "image", required: false }
+              - { label: "Категория", name: "category", widget: "select", options: [{label: "Minecraft", value: "minecraft"}, {label: "Музыка", value: "music"}, {label: "Другое", value: "other"}], default: "minecraft" }
+              - { label: "Дата публикации", name: "date", widget: "datetime", required: false }
