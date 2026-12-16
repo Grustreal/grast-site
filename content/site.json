@@ -31,8 +31,8 @@
   "heroImage": "",
   "videosTitle": "НОВЫЕ ВИДЕО.\\nНОВЫЕ ЗАДУМКИ.",
   "videosDescription": "Новые ролики с YouTube появляются здесь автоматически. Выбирай выпуск и смотри, что на этот раз происходит в кубическом мире.",
-  "youtubeChannelId": "",
-  "youtubeUrl": "https://www.youtube.com/",
+  "youtubeUrl": "https://www.youtube.com/@MrTheGrust",
+  "youtubeChannelId": "UCJahhl1NoUVyc-96Q7S8v5g",
   "aboutTitle": "ПРИВЕТ,\\nЯ ГРАСТ.",
   "aboutText": "Я снимаю Minecraft-ролики, в которых придумываю себе задачи, строю необычные вещи и проверяю, что из этого выйдет. Мне нравится превращать простую идею в целое приключение.",
   "aboutText2": "На канале — только Minecraft-проекты. А ещё я люблю музыку и планирую выпускать собственные песни: они появятся здесь, когда будут готовы.",
@@ -48,10 +48,10 @@
   "musicTitle": "МУЗЫКА — СКОРО.",
   "musicText": "Я также пишу песни. Пока релизов нет, но когда первая композиция будет готова, она появится в этом разделе.",
   "footerNote": "Увидимся в следующем мире.",
-  "accent": "#a8ff45",
+  "accent": "#45ffe8",
   "socials": {
-    "youtube": "",
-    "telegram": "",
+    "youtube": "https://www.youtube.com/@MrTheGrust",
+    "telegram": "https://t.me/grust_mmm",
     "tiktok": ""
   }
 }
